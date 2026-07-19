@@ -1,2 +1,2 @@
 # project
-hello everyont
+hello everyone
